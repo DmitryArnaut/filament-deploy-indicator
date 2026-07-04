@@ -2,6 +2,13 @@
 
 All notable changes to `filament-deploy-indicator` will be documented in this file.
 
+## [1.3.2](https://github.com/arnautdev/filament-deploy-indicator/compare/v1.3.1...v1.3.2) (2026-07-04)
+
+
+### Bug Fixes
+
+* disable DevTools in deploy indicator config ([73e1def](https://github.com/arnautdev/filament-deploy-indicator/commit/73e1def9d4faaec8a8f5f5ca0f333f93895b8da6))
+
 ## [1.3.1](https://github.com/arnautdev/filament-deploy-indicator/compare/v1.3.0...v1.3.1) (2026-07-01)
 
 
