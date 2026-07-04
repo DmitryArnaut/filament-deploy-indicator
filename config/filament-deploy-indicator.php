@@ -165,7 +165,7 @@ return [
     |
     */
     'dev_tools' => [
-        'enabled' => true,
+        'enabled' => false,
 
         'group_label' => 'filament-deploy-indicator::deploy-indicator.dev_tools.group',
 
