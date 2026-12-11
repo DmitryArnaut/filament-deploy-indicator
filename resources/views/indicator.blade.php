@@ -46,7 +46,11 @@
                 <span class="opacity-70">•</span>
                 <span class="font-mono opacity-80">{{ $secondary }}</span>
             @endif
-            <x-heroicon-m-chevron-down class="w-3 h-3 opacity-70" />
+            <x-filament::icon
+                icon="heroicon-m-chevron-down"
+                :size="\Filament\Support\Enums\IconSize::ExtraSmall"
+                class="w-3 h-3 opacity-70"
+            />
         </x-filament::button>
     </x-slot>
 
