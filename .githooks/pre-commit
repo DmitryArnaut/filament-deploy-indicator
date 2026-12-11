@@ -1,0 +1,17 @@
+#!/bin/sh
+# Runs the same checks as .github/workflows/lint.yml before each commit.
+# Skip once with: git commit --no-verify
+
+echo "pre-commit: composer test:lint (Pint)"
+if ! composer test:lint; then
+    echo ""
+    echo "Pint found style issues. Fix them with: composer lint"
+    exit 1
+fi
+
+echo "pre-commit: composer test:refactor (Rector)"
+if ! composer test:refactor; then
+    echo ""
+    echo "Rector found changes. Apply them with: composer refactor"
+    exit 1
+fi
